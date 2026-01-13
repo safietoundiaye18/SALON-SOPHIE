@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Salon de Coifure</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-rbsA2VBKQhggwzxH7pPCaAqO46MgnOM80zW1RWuH61DGLwZJEdK2Kadq2F9CUG65" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+    <nav class="navbar navbar-expand-lg  py-0" >
+        <div class="container-fluid d-flex justify-content-between">
+            <a class="navbar-brand py-0" href="#"><img src="img/LOGO3 (2).png" alt="logo" height="90"></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav ms-auto display-6">
+                    <li class="nav-item">
+                        <a href="#Accueil" class="nav-link">Accueil</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a href="#propos" class="nav-link"> A propos</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a href="#Services" class="nav-link">Services</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a href="#Contact" class="nav-link">Contact</a>
+                    </li>
+                </ul>
+
+            </div>
+        </div>
+
+    </nav>
+    </header>
+<main>
+    <section id="Accueil" class="hero">
+        <div class="container-fluid her  text-center py-5">
+            <div class="position-relative top-50 start-50 translate-middle">
+                <h1 class="HER display-3 fw-bold ">Votre beauté, notre passion</h1>
+                <p class="HER display-6 lead">Un style unique, pour chaque femme</p>
+                <button class="btn  btn-outline-custom">Decouvrir nos services</button>
+            </div>
+        </div>
+    </section>
+    <section id="propos" class="about py-5">
+        <div>
+            <h1 class="prop display-4 text-center text-uppercase">à propos de nous</h1>
+            <p class="fs-4 text-wrap mx-5 py-3">Sophie est un salon de coifure expérimenté, passionné qui transforme
+                chaque coupe, soin, et coifure en une expérience unique, pourrévéler votre élégance naturelle.
+                Venez vivre un moment de detente, de créativité et de confiance.
+                réservez votre rend-vous dès aujourd'hui et laissez-nous sublimer votre style!
+            </p>
+        </div>
+    </section>
+
+    <section id="Services" class="services py-5">
+        <h1 class="text-uppercase display-4 text-center">Nos services</h1>
+        <div id="carouselExampleCaptions" class="carousel slide" data-bs-ride="false">
+            <!-- <div class="">
+                <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active"
+                    aria-current="true" aria-label="Slide 1"></button>
+                <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1"
+                    aria-label="Slide 2"></button>
+                <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2"
+                    aria-label="Slide 3"></button>
+            </div> -->
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <h5 class="display-5 text-center">Coifure</h5>
+                   <div class=""><img src="img/Coif - Copie.jpeg" class=" image mx-auto d-block " alt=""></div>    
+                </div>
+                <div class="carousel-item">
+                    <h5 class="display-5 text-center">Tresses</h5>
+                    <div class=" "><img src="img/TRESS.jpeg" class="image d-block mx-auto" alt=""></div>
+                </div>
+                <div class="carousel-item">
+                    <h5 class="display-6 text-center">Produits capilaires</h5>
+                    <img src="img/LOGO2 (3).png" class="d-block image mx-auto" alt="">
+                </div>
+
+                <div class="carousel-item">
+                    <h5 class="display-5 text-center" >Pedicure</h5>
+                    <img src="img/ongle.jpeg" class="d-block image mx-auto" alt="">
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions"
+                data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions"
+                data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
+        </div>
+    </section>
+
+    <section id="Contact" class="contact">
+        <h1 class="text-uppercase display-4 text-center pt-3">Contact</h1>
+
+        <div class="d-flex gap-5 justify-content-center my-3">
+        <div class=" border p-3 shadow-sm">
+            <h2 class="text-center">Numéro</h2>
+            <p class="fs-5">+221 70 586 38 76</p>
+        </div>
+
+        <div class="border p-3 shadow-sm">
+            <h2 class="text-center">Adresse</h2>
+            <p  class="fs-5">Yoff, près du marché</p>
+        </div>
+        </div>
+        
+        <form class="mt-5 pb-5 ">
+            <div class="form mx-auto shadow p-5 ">
+            <div class="mb-3">
+    <label for="Nom" class="form-label">Nom</label>
+    <input type="Nom" class="form-control" id="Nom" aria-describedby="">
+  </div>
+
+  <div class="mb-3">
+    <label for="Email" class="form-label">Email</label>
+    <input type="email" class="form-control" id="Email">
+  </div>
+
+  <div class="mb-3">
+  <label for="Message" class="form-label">Message</label>
+  <textarea class="form-control" id="Message" rows="3"></textarea>
+</div>
+ <button type="submit" class="btn1 fs-5 border border-0 rounded-pill p-3 mt-5 px-5 d-block mx-auto ">Envoyer</button>
+</div>
+ 
+</form>
+    </section>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</main>
+<footer class="d-flex justify-content-center gap-5 pt-3">
+    <p class="">©2026 <b>Sophi Salon </b> Tout droits réservé</p>
+    <p>
+   <a href=""> <i class="fa-brands  fa-facebook fa-xl" style="color:  rgb(224, 204, 176);"></i></a>
+    <a href=""><i class="fa-brands fa-square-instagram fa-xl" style="color: rgb(224, 204, 176);"></i></a>
+    <a href=""><i class="fa-brands fa-youtube fa-xl" style="color: rgb(224, 204, 176);"></i></a>
+    </p>
+</footer>
+
+</html>

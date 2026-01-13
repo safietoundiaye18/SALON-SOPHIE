@@ -1,0 +1,66 @@
+.navbar{
+    
+    background-color: rgb(225, 99, 54);
+}
+.nav-link{
+    color: rgb(224, 204, 176);
+}
+.hero{
+    background-image: url(img/bg1.jpeg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 100%;
+    background-position: center;
+    height: 85vh;
+    
+    
+}
+.her{
+    width: 100%;
+    height: 85vh;
+    background-color: rgba(0, 0, 0, 0.3);
+}
+.HER{
+    color: rgb(224, 204, 176);
+}
+.btn-outline-custom{
+    background-color: transparent;
+    border: 2px solid rgb(224, 204, 176);
+    border-radius: 15px;
+    color: rgb(224, 204, 176);
+}
+.btn-outline-custom:hover{
+    background-color: rgb(74, 35, 15);
+    border: 2px solid rgb(224, 204, 176);
+    color: rgb(224, 204, 176);
+}
+
+/* .contact{
+    background-color: rgb(224, 204, 176);
+} */
+.services{
+    background-color: rgb(225, 99, 54);
+    color: rgb(224, 204, 176);
+}
+.image{
+    width: 50%;
+    height: 70vh;
+}
+.form{
+    width: 70%;
+}
+.btn1{
+   
+    background-color: rgb(225, 99, 54);
+    color: rgb(224, 204, 176)
+}
+footer{
+    background-color: rgb(225, 99, 54);
+   color: rgb(224, 204, 176)
+}
+.form-control:hover{
+    border: 1px solid  rgb(225, 99, 54);
+}
+i{
+    padding-right: 15px;
+}
